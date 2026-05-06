@@ -2,6 +2,7 @@ import { useItems } from "./hooks/useItems";
 import { useAutoClear } from "./hooks/useAutoClear";
 import { Header } from "./components/Header";
 import { ShoppingList } from "./components/ShoppingList";
+import { MealPlannerSidebar } from "./components/MealPlannerSidebar";
 
 function App() {
   const { items, loading, addItem, toggleItem, deleteItem } = useItems();
@@ -29,6 +30,8 @@ function App() {
           />
         )}
       </div>
+
+      <MealPlannerSidebar />
     </div>
   );
 }
